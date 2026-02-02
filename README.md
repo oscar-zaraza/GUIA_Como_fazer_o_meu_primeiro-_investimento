@@ -12,3 +12,5 @@ Além disso, o objetivo é me apoiar para:
 3. Identificar instrumentos de baixo risco.  
 4. Entender como diversificar para proteger o capital.  
 5. Evitar erros comuns de iniciantes.  
+
+#Segue o Link do caderno: https://notebooklm.google.com/notebook/4f3611ec-8770-4d99-8a06-3d9e0102e1ee
